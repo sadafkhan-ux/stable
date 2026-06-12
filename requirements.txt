@@ -1,0 +1,30 @@
+# ============================================
+# 🌙 MoonBaby AI - Stable Diffusion Video Generator
+# Python Dependencies
+# ============================================
+
+# Core AI Framework
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# Hugging Face Diffusers (Stable Diffusion + SVD)
+diffusers>=0.27.0
+transformers>=4.38.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+
+# Image & Video Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+imageio>=2.33.0
+imageio-ffmpeg>=0.4.9
+
+# Web UI
+gradio>=4.19.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.66.0
+einops>=0.7.0
+omegaconf>=2.3.0
